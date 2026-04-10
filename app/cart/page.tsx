@@ -7,7 +7,6 @@ export default function CartPage() {
   const cart = useCartStore((state) => state.cart);
   const removeFromCart = useCartStore((state) => state.removeFromCart);
 
-  // hitung total harga
   const totalPrice = cart.reduce(
     (total, item) => total + item.price * item.quantity,
     0
@@ -18,14 +17,23 @@ export default function CartPage() {
       <h1 className="text-2xl font-bold mb-6">🛒 Cart</h1>
 
       {cart.length === 0 ? (
-        <div className="text-center mt-10">
-          <p className="text-gray-500 mb-4">Cart is empty</p>
+        // 🔥 EMPTY STATE PREMIUM
+        <div className="text-center mt-16">
+          <div className="text-6xl mb-4">🛒</div>
+
+          <h2 className="text-xl font-semibold mb-2">
+            Your cart is empty
+          </h2>
+
+          <p className="text-gray-500 mb-6">
+            Looks like you haven't added anything yet
+          </p>
 
           <Link
             href="/"
-            className="bg-blue-500 text-white px-4 py-2 rounded"
+            className="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600 transition"
           >
-            Back to Shop
+            Start Shopping
           </Link>
         </div>
       ) : (
@@ -34,7 +42,7 @@ export default function CartPage() {
           {cart.map((item) => (
             <div
               key={item.id}
-              className="flex justify-between items-center border p-4 rounded-lg shadow-sm"
+              className="flex justify-between items-center border p-4 rounded-lg shadow-sm hover:shadow-md transition"
             >
               <div className="flex items-center gap-4">
                 <img

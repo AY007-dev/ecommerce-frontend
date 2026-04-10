@@ -13,13 +13,13 @@ export default function Navbar() {
   );
 
   return (
-    <nav className="flex justify-between items-center p-4 shadow-md sticky top-0 bg-white z-50">
+    <nav className="flex justify-between items-center p-4 shadow-md sticky top-0 bg-white/80 backdrop-blur z-50">
       {/* LOGO */}
       <Link href="/" className="text-xl font-bold">
         MyStore
       </Link>
 
-      {/* CART */}
+      {/* CART ICON */}
       <Link href="/cart" className="relative">
         <span className="text-2xl">🛒</span>
 
