@@ -1,36 +1,140 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛒 E-Commerce Frontend App
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-13+-black?logo=next.js)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css\&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-State%20Management-orange)
+![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
 
-First, run the development server:
+A modern and responsive e-commerce frontend application built using Next.js, Tailwind CSS, and Zustand.
+This project demonstrates a complete shopping flow from product listing to checkout and order success.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🚀 Live Demo
+
+👉 https://ecommerce-frontend-mu-flame.vercel.app/
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home](./screenshots/home.png)
+
+### 🛒 Cart Page
+
+![Cart](./screenshots/cart.png)
+
+### 💳 Checkout Page
+
+![Checkout](./screenshots/checkout.png)
+
+### 🎉 Success Page
+
+![Success](./screenshots/success.png)
+
+---
+
+## ✨ Features
+
+* 🛍 Product listing (API integration)
+* ➕ Add to Cart (Zustand state management)
+* 🛒 Cart page with quantity & total price
+* 💾 Persistent cart (localStorage)
+* ⚡ Realtime cart badge (navbar)
+* 💳 Checkout page with form validation
+* 🎉 Order success page with Order ID & confetti animation
+* 📱 Fully responsive design
+
+---
+
+## 🛠 Tech Stack
+
+* ⚛️ Next.js (App Router)
+* 🎨 Tailwind CSS
+* 🧠 Zustand (state management)
+* 🎊 canvas-confetti (animation)
+
+---
+
+## 📂 Project Structure
+
+```
+app/
+ ├── page.tsx
+ ├── cart/page.tsx
+ ├── checkout/page.tsx
+ ├── success/page.tsx
+
+components/
+ ├── Navbar.tsx
+ ├── product/ProductCard.tsx
+
+store/
+ ├── cartStore.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/AY007-dev/ecommerce-frontend.git
+cd ecommerce-frontend
+npm install
+npm run dev
+```
 
-## Learn More
+Open in browser:
 
-To learn more about Next.js, take a look at the following resources:
+```
+http://localhost:3000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧪 Demo Flow
 
-## Deploy on Vercel
+1. Browse products
+2. Add items to cart
+3. Go to cart page
+4. Proceed to checkout
+5. Fill in details
+6. Place order 🎉
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 💼 Use Case
+
+This project is built as a portfolio project to demonstrate:
+
+* Frontend development skills
+* State management using Zustand
+* Modern UI/UX practices
+* Real-world e-commerce flow
+
+---
+
+## 👨‍💻 Author
+
+**Achmad Fathi**
+Frontend Web Developer
+
+* GitHub: https://github.com/AY007-dev
+* Email: [achmad.fathi.dev@gmail.com](mailto:achmad.fathi.dev@gmail.com)
+
+---
+
+## ⭐ Future Improvements
+
+* 🔐 Authentication (login/register)
+* 💳 Payment integration (Midtrans / Stripe)
+* 📦 Order history
+* 🌙 Dark mode
+
+---
+
+## 🌟 Support
+
+If you like this project, please ⭐ the repository on GitHub!
