@@ -12,8 +12,8 @@ export default function SuccessPage() {
     const id = "ORD-" + Math.floor(Math.random() * 1000000);
     setOrderId(id);
 
-    // confetti effect 🎊
-    confetti({
+    // confetti effect 🎊 (fix TypeScript error)
+    (confetti as any)({
       particleCount: 150,
       spread: 70,
       origin: { y: 0.6 },
